@@ -1,0 +1,18 @@
+Thai Adult Disease Screening Guide
+Copyright (c) 2026 Warodom Phaenthong, M.D.
+
+The app's source code, layout and screening logic are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+The full licence text is in the LICENSE file and at
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+No warranty. The app is decision support for healthcare professionals. It does not replace the
+source guidelines, local hospital protocols, clinical judgement or the health scheme's own rules.
+
+Not covered by this licence:
+- Screening recommendations, ages, intervals and evidence grades are summarised from the
+  Department of Medical Services (DMS), Ministry of Public Health, Thailand, health check-up
+  guideline 2565, and from the other Thai and international guidelines named on each card and in
+  the app's references list. That content belongs to its publishers. It is summarised, not
+  reproduced verbatim.
+- No source PDFs are included in this repository.
